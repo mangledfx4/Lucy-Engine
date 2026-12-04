@@ -27,7 +27,7 @@ God I have too much free time
 
 Just provide a compiled version of Lua (according to the version the makefile contains, if needed you can edit it and the code for newer versions) in your Downloads folder and run "make"
 
-Liblua doesn't do anything to help, though I still recommend to have it installed
+Liblua doesn't do anything to help building it, though I still recommend to have it installed for learning Lua in general
 
 # why am I using older versions of OpenGL mixed with SDL2?
 
