@@ -1,3 +1,7 @@
+# Lucy Engine
+# GitHub can be found at:
+# https://github.com/mangledfx4/Lucy-Engine
+
 CC = gcc
 
 LUA = $(HOME)/Downloads/lua-5.5.1
