@@ -17,6 +17,8 @@ $(TARGET): $(SRC)
 
 debug: $(SRC)
 	$(CC) $(DCFLAGS) $(SRC) -o $(DEBUG) $(LIBS)
+install:
+	sudo apt install build-essential libsdl2-dev libsdl2-ttf-dev libgl-dev liblua5.4-dev
 
 clean:
 	rm -f $(TARGET)
